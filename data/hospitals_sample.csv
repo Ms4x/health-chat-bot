@@ -1,0 +1,86 @@
+name,type,ownership,address,phone,latitude,longitude
+District Government Hospital,General,Government,123 Main Rd,01234-111111,17.3850,78.4867
+Community Health Center,Primary,Government,45 Rural Lane,01234-222222,17.5000,78.4000
+Taluk Hospital,General,Government,78 Taluk St,01234-333333,17.2500,78.6000
+Area Hospital North,General,Government,56 North Ave,01234-444444,17.4300,78.5200
+Area Hospital East,General,Government,12 East Cross Rd,01234-555555,17.3800,78.5600
+Maternity & Child Care Hospital,Maternal/Child,Government,9 Mother Care Rd,01234-666666,17.3950,78.4700
+Urban Primary Health Center #1,Primary,Government,3 Civic Ward Ln,01234-777777,17.3650,78.4800
+Urban Primary Health Center #2,Primary,Government,10 Market Circle,01234-888888,17.3500,78.5000
+Fever Hospital,Infectious Diseases,Government,22 Health Block,01234-999999,17.4000,78.4900
+District TB Center,Specialty,Government,5 Respiratory Ln,01234-121212,17.4100,78.4750
+Cancer Care Regional Center,Oncology,Government,41 Oncology Park,01234-131313,17.3920,78.5100
+Cardiac Care Unit,Cardiology,Government,88 Heartline Rd,01234-141414,17.3880,78.4950
+Institute of Mental Health,Psychiatric,Government,77 Mind Well St,01234-151515,17.3825,78.5050
+District Eye Hospital,Ophthalmology,Government,66 Vision Ave,01234-161616,17.3865,78.5155
+Regional Orthopedic Center,Orthopedic,Government,25 Bone Care Rd,01234-171717,17.3790,78.4820
+ENT Specialty Hospital,ENT,Government,53 Ear Nose Throat Rd,01234-181818,17.3970,78.5010
+Government Dental College & Hospital,Dental,Government,91 Dental College Rd,01234-191919,17.3935,78.4925
+Trauma & Emergency Center,Emergency,Government,2 Rapid Response Ln,01234-202020,17.3890,78.4888
+Blood Bank & Transfusion Unit,Blood Bank,Government,18 Lifeline St,01234-212121,17.3910,78.4840
+Regional Diagnostic Center,Diagnostics,Government,29 Scan Plaza,01234-232323,17.3960,78.4930
+District Rehabilitation Center,Rehabilitation,Government,7 Recovery Rd,01234-242424,17.4010,78.4995
+Mother & Newborn Care Annex,Maternal/Child,Government,34 Infant Care Ln,01234-252525,17.3830,78.4895
+Vaccination Outreach Clinic,Primary,Government,11 Immunity Circle,01234-262626,17.3875,78.4815
+Seasonal Disease Control Unit,Infectious Diseases,Government,4 Vector Lane,01234-272727,17.3990,78.4970
+Public Health Laboratory,Laboratory,Government,13 Lab Square,01234-282828,17.4050,78.4860
+All India Institute of Medical Sciences (AIIMS) Delhi,Tertiary,Government,Ansari Nagar,011-26588500,28.5672,77.2100
+Safdarjung Hospital,General,Government,Ring Road,011-26165060,28.5665,77.2059
+Lok Nayak Hospital,General,Government,JLN Marg,011-23235000,28.6412,77.2410
+King Edward Memorial Hospital (KEM) Mumbai,General,Government,Acharya Donde Marg,022-24107000,18.9789,72.8328
+Sir JJ Hospital Mumbai,Tertiary,Government,J Jijibhoy Rd,022-23735555,18.9623,72.8338
+Nair Hospital Mumbai,General,Government,Dr A L Nair Rd,022-23027676,18.9656,72.8236
+Government General Hospital Chennai,General,Government,EVR Salai,044-25305000,13.0785,80.2740
+Institute of Child Health Chennai,Pediatric,Government,Harrisons Rd,044-28191135,13.0678,80.2593
+Stanley Medical College Hospital Chennai,Tertiary,Government,Old Jail Rd,044-25281347,13.1044,80.2931
+Bowring & Lady Curzon Hospital Bengaluru,General,Government,KC General Area,080-25591323,12.9822,77.6031
+Victoria Hospital Bengaluru,Tertiary,Government,KR Road,080-26701150,12.9614,77.5736
+National Institute of Mental Health and Neurosciences (NIMHANS) Bengaluru,Specialty,Government,Hosur Road,080-26995000,12.9426,77.5963
+IPGMER & SSKM Hospital Kolkata,Tertiary,Government,AJC Bose Rd,033-22235181,22.5375,88.3496
+Nil Ratan Sircar (NRS) Medical College Kolkata,General,Government,Sealdah,033-22656001,22.5674,88.3683
+Calcutta National Medical College Hospital Kolkata,General,Government,DL Khan Rd,033-22844831,22.5206,88.3639
+Civil Hospital Ahmedabad,General,Government,Asarwa,079-22681000,23.0525,72.6026
+Sardar Vallabhbhai Patel Institute Ahmedabad,Tertiary,Government,Ellisbridge,079-26576666,23.0258,72.5686
+SMS Hospital Jaipur,Tertiary,Government,JLN Marg,0141-2560291,26.9002,75.8150
+JK Lone Hospital Jaipur,Pediatric,Government,NH 52,0141-2619421,26.9047,75.8129
+King George's Medical University Hospital Lucknow,Tertiary,Government,Shah Mina Rd,0522-2257450,26.8692,80.9144
+Balrampur Hospital Lucknow,General,Government,Golaganj,0522-2624888,26.8672,80.9041
+Government Medical College Nagpur,General,Government,Hanuman Nagar,0712-2744671,21.1458,79.0736
+Mayo Hospital Nagpur,General,Government,Mayo Chowk,0712-2541234,21.1550,79.0895
+Government Medical College Pune,General,Government,Near Railway Station,020-26126868,18.5286,73.8740
+YCM Hospital Pimpri Pune,General,Government,PCMC Area,020-27412101,18.6298,73.8060
+CIVIL Hospital Surat,General,Government,Majura Gate,0261-2244175,21.1888,72.8300
+Government Hospital Coimbatore,General,Government,Trichy Road,0422-2301393,11.0002,76.9665
+Kovai Maternity Centre Coimbatore,Maternal/Child,Government,Avinashi Rd,0422-2245678,11.0189,76.9861
+Government Wenlock Hospital Mangaluru,General,Government,Hampankatta,0824-2415400,12.8715,74.8421
+Government Hospital Mysuru,General,Government,Irwin Road,0821-2420624,12.3118,76.6529
+Mandya District Hospital,General,Government,BM Road,08232-220045,12.5242,76.8953
+Warangal Government Hospital,General,Government,Hanamakonda,0870-2444555,18.0001,79.5581
+Kakatiya Medical College Hospital Warangal,Tertiary,Government,MGM Road,0870-2455025,17.9795,79.5923
+Government Hospital Vijayawada,General,Government,Eluru Road,0866-2575555,16.5101,80.6400
+Government Hospital Guntur,General,Government,Arundelpet,0863-2225555,16.3075,80.4365
+Government Hospital Nellore,General,Government,Trunk Road,0861-2301234,14.4426,79.9865
+Government Hospital Tirupati,General,Government,Alipiri Rd,0877-2233333,13.6288,79.4192
+Government Hospital Visakhapatnam,General,Government,Chinna Waltair,0891-2567890,17.7229,83.3155
+Government Hospital Kochi,General,Government,Marine Drive,0484-2351234,9.9674,76.2455
+Government Medical College Thiruvananthapuram,General,Government,Chalai Bazaar,0471-2528386,8.5241,76.9366
+Government Hospital Madurai,General,Government,East Veli St,0452-2531234,9.9197,78.1193
+Government Rajaji Hospital Madurai,Tertiary,Government,Panagal Road,0452-2566000,9.9305,78.1234
+Government Hospital Patna,General,Government,Ashok Rajpath,0612-2671900,25.6206,85.1796
+PMCH Patna,Tertiary,Government,Ashok Rajpath,0612-2673000,25.6186,85.1749
+Government Hospital Bhopal,General,Government,Rosy Colony,0755-2701234,23.2546,77.4027
+AIIMS Bhopal,Tertiary,Government,Saket Nagar,0755-2673100,23.2126,77.4311
+Government Hospital Chandigarh,General,Government,Sector 32,0172-2601023,30.7046,76.7933
+GMCH Chandigarh,Tertiary,Government,Sector 32B,0172-2601024,30.7052,76.7913
+Government Hospital Dehradun,General,Government,Haridwar Road,0135-2651234,30.3165,78.0322
+Government Doon Medical College Dehradun,Tertiary,Government,Patel Nagar,0135-2725000,30.3170,78.0350
+Government Hospital Guwahati,General,Government,GNB Road,0361-2541234,26.1806,91.7539
+Government Medical College Guwahati,Tertiary,Government,Bhangagarh,0361-2529457,26.1722,91.7638
+Government Hospital Ranchi,General,Government,Kanke Road,0651-2541234,23.3803,85.3250
+RIMS Ranchi,Tertiary,Government,Bariatu,0651-2545444,23.3869,85.3480
+Government Hospital Jaipur Road Ajmer,General,Government,Jaipur Road,0145-2421234,26.4486,74.6399
+Government Hospital Kota,General,Government,Jhalawar Road,0744-2321234,25.1825,75.8391
+Government Hospital Udaipur,General,Government,Hiran Magri,0294-2411234,24.5854,73.7125
+Government Hospital Jodhpur,General,Government,Ratanada,0291-2511234,26.2389,73.0243
+Government Hospital Srinagar,General,Government,Karan Nagar,0194-2451234,34.0837,74.7973
+SKIMS Srinagar,Tertiary,Government,Soura,0194-2401013,34.1287,74.8030

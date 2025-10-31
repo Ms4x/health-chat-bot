@@ -1,0 +1,2392 @@
+[
+  {
+    "disease": "Fever",
+    "symptoms": [
+      "high temperature",
+      "chills",
+      "sweating",
+      "headache"
+    ],
+    "remedies": "Rest, drink fluids, paracetamol if needed.",
+    "when_to_escalate": "If fever >3 days, very high (>103°F), or with chest pain/difficulty breathing.",
+    "source": "WHO – Influenza and Fever Management (https://www.who.int/news-room/fact-sheets/detail/influenza)",
+    "formatted_reply": "**Fever**\n\n🔹 **Symptoms:** high temperature, chills, sweating, headache\n💊 **Remedies:** Rest, drink fluids, paracetamol if needed.\n⚠️ **When to see a doctor:** If fever >3 days, very high (>103°F), or with chest pain/difficulty breathing.\n📖 **Source:** WHO – Influenza and Fever Management (https://www.who.int/news-room/fact-sheets/detail/influenza)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "high temperature": [],
+      "chills": [],
+      "sweating": [],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ]
+    }
+  },
+  {
+    "disease": "Common Cold",
+    "symptoms": [
+      "runny nose",
+      "sore throat",
+      "sneezing",
+      "mild cough"
+    ],
+    "remedies": "Rest, warm fluids, saline spray, steam inhalation.",
+    "when_to_escalate": "If fever >3 days, or breathing difficulty develops.",
+    "source": "CDC – Common Cold (https://www.cdc.gov/common-cold/index.html)",
+    "formatted_reply": "**Common Cold**\n\n🔹 **Symptoms:** runny nose, sore throat, sneezing, mild cough\n💊 **Remedies:** Rest, warm fluids, saline spray, steam inhalation.\n⚠️ **When to see a doctor:** If fever >3 days, or breathing difficulty develops.\n📖 **Source:** CDC – Common Cold (https://www.cdc.gov/common-cold/index.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "runny nose": [
+        "nasal discharge",
+        "watery nose",
+        "runny-nose"
+      ],
+      "sore throat": [
+        "throat pain",
+        "scratchy throat"
+      ],
+      "sneezing": [
+        "achoo",
+        "sneeze"
+      ],
+      "mild cough": [
+        "dry cough",
+        "throat clearing"
+      ]
+    }
+  },
+  {
+    "disease": "Influenza(Flu)",
+    "symptoms": [
+      "fever",
+      "cough",
+      "sore throat",
+      "fatigue"
+    ],
+    "remedies": "Rest, fluids, annual flu vaccine recommended.",
+    "when_to_escalate": "If chest pain, confusion, or breathing trouble occurs.",
+    "source": "WHO – Influenza (https://www.who.int/news-room/fact-sheets/detail/influenza)",
+    "formatted_reply": "**Influenza (Flu)**\n\n🔹 **Symptoms:** fever, cough, sore throat, fatigue\n💊 **Remedies:** Rest, fluids, annual flu vaccine recommended.\n⚠️ **When to see a doctor:** If chest pain, confusion, or breathing trouble occurs.\n📖 **Source:** WHO – Influenza (https://www.who.int/news-room/fact-sheets/detail/influenza)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "cough": [
+        "persistent cough",
+        "dry cough"
+      ],
+      "sore throat": [
+        "throat pain",
+        "scratchy throat"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ]
+    }
+  },
+  {
+    "disease": "Sinusitis",
+    "symptoms": [
+      "facial pain",
+      "nasal congestion",
+      "headache"
+    ],
+    "remedies": "Steam inhalation, hydration, pain relief if needed.",
+    "when_to_escalate": "If symptoms >10 days with fever.",
+    "source": "CDC – Sinus Infection (https://www.cdc.gov/sinus-infection/index.html)",
+    "formatted_reply": "**Sinusitis**\n\n🔹 **Symptoms:** facial pain, nasal congestion, headache\n💊 **Remedies:** Steam inhalation, hydration, pain relief if needed.\n⚠️ **When to see a doctor:** If symptoms >10 days with fever.\n📖 **Source:** CDC – Sinus Infection (https://www.cdc.gov/sinus-infection/index.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "facial pain": [],
+      "nasal congestion": [],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ]
+    }
+  },
+  {
+    "disease": "Tonsillitis",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "difficulty swallowing"
+    ],
+    "remedies": "Warm salt water gargle, hydration, rest.",
+    "when_to_escalate": "If severe throat pain or breathing issues.",
+    "source": "NHS – Tonsillitis (https://www.nhs.uk/conditions/tonsillitis/)",
+    "formatted_reply": "**Tonsillitis**\n\n🔹 **Symptoms:** sore throat, fever, difficulty swallowing\n💊 **Remedies:** Warm salt water gargle, hydration, rest.\n⚠️ **When to see a doctor:** If severe throat pain or breathing issues.\n📖 **Source:** NHS – Tonsillitis (https://www.nhs.uk/conditions/tonsillitis/)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sore throat": [
+        "throat pain",
+        "scratchy throat"
+      ],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "difficulty swallowing": []
+    }
+  },
+  {
+    "disease": "Strep Throat",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "swollen glands"
+    ],
+    "remedies": "Warm fluids, salt gargle, antibiotics if bacterial.",
+    "when_to_escalate": "If severe throat swelling or persistent fever.",
+    "source": "CDC – Strep Throat (https://www.cdc.gov/groupastrep/diseases-public/strep-throat.html)",
+    "formatted_reply": "**Strep Throat**\n\n🔹 **Symptoms:** sore throat, fever, swollen glands\n💊 **Remedies:** Warm fluids, salt gargle, antibiotics if bacterial.\n⚠️ **When to see a doctor:** If severe throat swelling or persistent fever.\n📖 **Source:** CDC – Strep Throat (https://www.cdc.gov/groupastrep/diseases-public/strep-throat.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sore throat": [
+        "throat pain",
+        "scratchy throat"
+      ],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "swollen glands": []
+    }
+  },
+  {
+    "disease": "Otitis Media(Ear Infection)",
+    "symptoms": [
+      "ear pain",
+      "fever",
+      "hearing difficulty"
+    ],
+    "remedies": "Warm compress, rest, pain relievers.",
+    "when_to_escalate": "If discharge, severe pain, or high fever.",
+    "source": "CDC – Ear Infection (https://www.cdc.gov/ear-infections/index.html)",
+    "formatted_reply": "**Otitis Media (Ear Infection)**\n\n🔹 **Symptoms:** ear pain, fever, hearing difficulty\n💊 **Remedies:** Warm compress, rest, pain relievers.\n⚠️ **When to see a doctor:** If discharge, severe pain, or high fever.\n📖 **Source:** CDC – Ear Infection (https://www.cdc.gov/ear-infections/index.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "ear pain": [],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "hearing difficulty": []
+    }
+  },
+  {
+    "disease": "Conjunctivitis(Pink Eye)",
+    "symptoms": [
+      "red eyes",
+      "itchiness",
+      "watery discharge"
+    ],
+    "remedies": "Avoid touching eyes, wash hands, clean tissues.",
+    "when_to_escalate": "If severe pain, vision loss, or swelling.",
+    "source": "WHO – Eye Health (https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment)",
+    "formatted_reply": "**Conjunctivitis (Pink Eye)**\n\n🔹 **Symptoms:** red eyes, itchiness, watery discharge\n💊 **Remedies:** Avoid touching eyes, wash hands, clean tissues.\n⚠️ **When to see a doctor:** If severe pain, vision loss, or swelling.\n📖 **Source:** WHO – Eye Health (https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "red eyes": [],
+      "itchiness": [],
+      "watery discharge": []
+    }
+  },
+  {
+    "disease": "Gastroenteritis(Stomach Flu)",
+    "symptoms": [
+      "diarrhea",
+      "vomiting",
+      "stomach pain"
+    ],
+    "remedies": "ORS, fluids, light diet.",
+    "when_to_escalate": "If dehydration, high fever, or blood in stool.",
+    "source": "WHO – Diarrhoeal Disease (https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease)",
+    "formatted_reply": "**Gastroenteritis (Stomach Flu)**\n\n🔹 **Symptoms:** diarrhea, vomiting, stomach pain\n💊 **Remedies:** ORS, fluids, light diet.\n⚠️ **When to see a doctor:** If dehydration, high fever, or blood in stool.\n📖 **Source:** WHO – Diarrhoeal Disease (https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "diarrhea": [
+        "loose stools",
+        "runny stools"
+      ],
+      "vomiting": [
+        "throwing up",
+        "emesis"
+      ],
+      "stomach pain": []
+    }
+  },
+  {
+    "disease": "Food Poisoning",
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "abdominal cramps"
+    ],
+    "remedies": "Rest, fluids, avoid solid food until better.",
+    "when_to_escalate": "If dehydration or blood in stool.",
+    "source": "CDC – Foodborne Illness (https://www.cdc.gov/foodborneburden/index.html)",
+    "formatted_reply": "**Food Poisoning**\n\n🔹 **Symptoms:** nausea, vomiting, abdominal cramps\n💊 **Remedies:** Rest, fluids, avoid solid food until better.\n⚠️ **When to see a doctor:** If dehydration or blood in stool.\n📖 **Source:** CDC – Foodborne Illness (https://www.cdc.gov/foodborneburden/index.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "vomiting": [
+        "throwing up",
+        "emesis"
+      ],
+      "abdominal cramps": []
+    }
+  },
+  {
+    "disease": "Urinary Tract Infection(Urinary Tract Infection (UTI))",
+    "symptoms": [
+      "burning urination",
+      "frequent urination",
+      "lower abdominal pain"
+    ],
+    "remedies": "Stay hydrated, maintain hygiene.",
+    "when_to_escalate": "If fever, flank pain, or blood in urine.",
+    "source": "CDC – UTI (https://www.cdc.gov/antibiotic-use/community/for-patients/common-illnesses/uti.html)",
+    "formatted_reply": "**Urinary Tract Infection (UTI)**\n\n🔹 **Symptoms:** burning urination, frequent urination, lower abdominal pain\n💊 **Remedies:** Stay hydrated, maintain hygiene.\n⚠️ **When to see a doctor:** If fever, flank pain, or blood in urine.\n📖 **Source:** CDC – UTI (https://www.cdc.gov/antibiotic-use/community/for-patients/common-illnesses/uti.html)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "burning urination": [],
+      "frequent urination": [
+        "polyuria",
+        "peeing often"
+      ],
+      "lower abdominal pain": []
+    }
+  },
+  {
+    "disease": "Kidney Infection",
+    "symptoms": [
+      "back/flank pain",
+      "fever",
+      "painful urination"
+    ],
+    "remedies": "Seek antibiotics from doctor.",
+    "when_to_escalate": "If severe flank pain, high fever, or vomiting.",
+    "source": "NHS – Kidney Infection (https://www.nhs.uk/conditions/kidney-infection/)",
+    "formatted_reply": "**Kidney Infection**\n\n🔹 **Symptoms:** back/flank pain, fever, painful urination\n💊 **Remedies:** Seek antibiotics from doctor.\n⚠️ **When to see a doctor:** If severe flank pain, high fever, or vomiting.\n📖 **Source:** NHS – Kidney Infection (https://www.nhs.uk/conditions/kidney-infection/)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "back/flank pain": [],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "painful urination": []
+    }
+  },
+  {
+    "disease": "Diarrhea",
+    "symptoms": [
+      "frequent loose stools",
+      "stomach cramps",
+      "dehydration"
+    ],
+    "remedies": "Drink ORS, avoid oily foods.",
+    "when_to_escalate": "If dehydration or blood in stools.",
+    "source": "WHO – Diarrhoeal Disease (https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease)",
+    "formatted_reply": "**Diarrhea**\n\n🔹 **Symptoms:** frequent loose stools, stomach cramps, dehydration\n💊 **Remedies:** Drink ORS, avoid oily foods.\n⚠️ **When to see a doctor:** If dehydration or blood in stools.\n📖 **Source:** WHO – Diarrhoeal Disease (https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "frequent loose stools": [],
+      "stomach cramps": [],
+      "dehydration": []
+    }
+  },
+  {
+    "disease": "Constipation",
+    "symptoms": [
+      "hard stools",
+      "infrequent bowel movements"
+    ],
+    "remedies": "Increase fiber, fluids, physical activity.",
+    "when_to_escalate": "If pain, bleeding, or no relief with diet.",
+    "source": "NHS – Constipation (https://www.nhs.uk/conditions/constipation/)",
+    "formatted_reply": "**Constipation**\n\n🔹 **Symptoms:** hard stools, infrequent bowel movements\n💊 **Remedies:** Increase fiber, fluids, physical activity.\n⚠️ **When to see a doctor:** If pain, bleeding, or no relief with diet.\n📖 **Source:** NHS – Constipation (https://www.nhs.uk/conditions/constipation/)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "hard stools": [],
+      "infrequent bowel movements": []
+    }
+  },
+  {
+    "disease": "Acidity(GERD)",
+    "symptoms": [
+      "heartburn",
+      "chest discomfort",
+      "acid reflux"
+    ],
+    "remedies": "Avoid spicy food, eat small meals, elevate head when sleeping.",
+    "when_to_escalate": "If chest pain mimics heart attack, or vomiting blood.",
+    "source": "Mayo Clinic – GERD (https://www.mayoclinic.org/diseases-conditions/gerd/symptoms-causes/syc-20361940)",
+    "formatted_reply": "**Acidity (GERD)**\n\n🔹 **Symptoms:** heartburn, chest discomfort, acid reflux\n💊 **Remedies:** Avoid spicy food, eat small meals, elevate head when sleeping.\n⚠️ **When to see a doctor:** If chest pain mimics heart attack, or vomiting blood.\n📖 **Source:** Mayo Clinic – GERD (https://www.mayoclinic.org/diseases-conditions/gerd/symptoms-causes/syc-20361940)\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "heartburn": [],
+      "chest discomfort": [],
+      "acid reflux": []
+    }
+  },
+  {
+    "disease": "Back Pain",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Back Pain**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Migraine",
+    "symptoms": [
+      "throbbing headache",
+      "sensitivity to light",
+      "sensitivity to sound",
+      "nausea",
+      "visual disturbances"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Migraine**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "throbbing headache": [
+        "intense headache",
+        "pulsating head pain"
+      ],
+      "sensitivity to light": [],
+      "sensitivity to sound": [],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "visual disturbances": [
+        "blurred vision",
+        "aura",
+        "flashing lights"
+      ]
+    }
+  },
+  {
+    "disease": "Tension Headache",
+    "symptoms": [
+      "dull aching head",
+      "tightness around head",
+      "scalp tenderness",
+      "neck pain"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Tension Headache**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "dull aching head": [],
+      "tightness around head": [],
+      "scalp tenderness": [],
+      "neck pain": []
+    }
+  },
+  {
+    "disease": "Anemia",
+    "symptoms": [
+      "fatigue",
+      "pale skin",
+      "shortness of breath",
+      "dizziness",
+      "cold hands and feet"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Anemia**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "pale skin": [],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "dizziness": [
+        "lightheadedness",
+        "vertigo"
+      ],
+      "cold hands and feet": []
+    }
+  },
+  {
+    "disease": "Hypertension",
+    "symptoms": [
+      "often no symptoms",
+      "headache",
+      "dizziness",
+      "nosebleed",
+      "blurred vision"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hypertension**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "often no symptoms": [],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ],
+      "dizziness": [
+        "lightheadedness",
+        "vertigo"
+      ],
+      "nosebleed": [],
+      "blurred vision": []
+    }
+  },
+  {
+    "disease": "Diabetes Type 1",
+    "symptoms": [
+      "increased thirst",
+      "frequent urination",
+      "extreme hunger",
+      "unexplained weight loss",
+      "fatigue"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Diabetes Type 1**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "increased thirst": [],
+      "frequent urination": [
+        "polyuria",
+        "peeing often"
+      ],
+      "extreme hunger": [],
+      "unexplained weight loss": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ]
+    }
+  },
+  {
+    "disease": "Diabetes Type 2",
+    "symptoms": [
+      "frequent urination",
+      "excessive thirst",
+      "unexplained weight loss",
+      "fatigue",
+      "blurred vision"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Diabetes Type 2**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "frequent urination": [
+        "polyuria",
+        "peeing often"
+      ],
+      "excessive thirst": [
+        "polydipsia",
+        "very thirsty"
+      ],
+      "unexplained weight loss": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "blurred vision": []
+    }
+  },
+  {
+    "disease": "Thyroid(Hypo)",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Thyroid (Hypo)**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Thyroid(Hyper)",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Thyroid (Hyper)**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Asthma",
+    "symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness",
+      "coughing especially at night"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Asthma**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "wheezing": [
+        "whistling breath",
+        "wheeze"
+      ],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "chest tightness": [],
+      "coughing especially at night": []
+    }
+  },
+  {
+    "disease": "Allergic Rhinitis",
+    "symptoms": [
+      "sneezing",
+      "runny nose",
+      "nasal congestion",
+      "itchy eyes",
+      "postnasal drip"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Allergic Rhinitis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sneezing": [
+        "achoo",
+        "sneeze"
+      ],
+      "runny nose": [
+        "nasal discharge",
+        "watery nose",
+        "runny-nose"
+      ],
+      "nasal congestion": [],
+      "itchy eyes": [],
+      "postnasal drip": []
+    }
+  },
+  {
+    "disease": "Skin Allergy",
+    "symptoms": [
+      "red rash",
+      "itching",
+      "swelling",
+      "hives",
+      "blisters"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Skin Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "red rash": [
+        "skin rash",
+        "eruption"
+      ],
+      "itching": [
+        "pruritus",
+        "itchy skin"
+      ],
+      "swelling": [],
+      "hives": [],
+      "blisters": []
+    }
+  },
+  {
+    "disease": "Heat Stroke",
+    "symptoms": [
+      "high body temperature",
+      "confusion",
+      "loss of consciousness",
+      "hot dry skin",
+      "rapid pulse"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Heat Stroke**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "high body temperature": [],
+      "confusion": [],
+      "loss of consciousness": [],
+      "hot dry skin": [],
+      "rapid pulse": []
+    }
+  },
+  {
+    "disease": "Sunburn",
+    "symptoms": [
+      "red skin",
+      "painful skin",
+      "blisters",
+      "peeling skin",
+      "swelling"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Sunburn**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "red skin": [],
+      "painful skin": [],
+      "blisters": [],
+      "peeling skin": [],
+      "swelling": []
+    }
+  },
+  {
+    "disease": "Dehydration",
+    "symptoms": [
+      "thirst",
+      "dry mouth",
+      "dark urine",
+      "dizziness",
+      "weakness"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Dehydration**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "thirst": [],
+      "dry mouth": [],
+      "dark urine": [],
+      "dizziness": [
+        "lightheadedness",
+        "vertigo"
+      ],
+      "weakness": []
+    }
+  },
+  {
+    "disease": "Chickenpox",
+    "symptoms": [
+      "fever",
+      "itchy rash",
+      "blisters",
+      "fatigue",
+      "loss of appetite"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Chickenpox**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "itchy rash": [],
+      "blisters": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "loss of appetite": []
+    }
+  },
+  {
+    "disease": "Measles",
+    "symptoms": [
+      "fever",
+      "cough",
+      "runny nose",
+      "red eyes",
+      "rash"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Measles**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "cough": [
+        "persistent cough",
+        "dry cough"
+      ],
+      "runny nose": [
+        "nasal discharge",
+        "watery nose",
+        "runny-nose"
+      ],
+      "red eyes": [],
+      "rash": []
+    }
+  },
+  {
+    "disease": "Mumps",
+    "symptoms": [
+      "swollen salivary glands",
+      "fever",
+      "headache",
+      "muscle aches",
+      "loss of appetite"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Mumps**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "swollen salivary glands": [],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ],
+      "muscle aches": [],
+      "loss of appetite": []
+    }
+  },
+  {
+    "disease": "Whooping Cough",
+    "symptoms": [
+      "severe coughing fits",
+      "whooping sound",
+      "vomiting after coughing",
+      "runny nose",
+      "low-grade fever"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Whooping Cough**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "severe coughing fits": [],
+      "whooping sound": [],
+      "vomiting after coughing": [],
+      "runny nose": [
+        "nasal discharge",
+        "watery nose",
+        "runny-nose"
+      ],
+      "low-grade fever": []
+    }
+  },
+  {
+    "disease": "Pneumonia",
+    "symptoms": [
+      "fever",
+      "cough",
+      "shortness of breath",
+      "chest pain",
+      "fatigue"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Pneumonia**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "cough": [
+        "persistent cough",
+        "dry cough"
+      ],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "chest pain": [
+        "tightness in chest",
+        "pressure on chest"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ]
+    }
+  },
+  {
+    "disease": "Bronchitis",
+    "symptoms": [
+      "persistent cough",
+      "mucus production",
+      "fatigue",
+      "shortness of breath",
+      "slight fever"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Bronchitis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "persistent cough": [],
+      "mucus production": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "slight fever": []
+    }
+  },
+  {
+    "disease": "Sciatica",
+    "symptoms": [
+      "shooting leg pain",
+      "lower back pain",
+      "numbness in leg",
+      "tingling in foot"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Sciatica**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "shooting leg pain": [],
+      "lower back pain": [],
+      "numbness in leg": [],
+      "tingling in foot": []
+    }
+  },
+  {
+    "disease": "Arthritis",
+    "symptoms": [
+      "joint pain",
+      "stiffness",
+      "swelling",
+      "reduced range of motion",
+      "joint warmth"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Arthritis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "joint pain": [
+        "arthralgia",
+        "pain in joints"
+      ],
+      "stiffness": [],
+      "swelling": [],
+      "reduced range of motion": [],
+      "joint warmth": []
+    }
+  },
+  {
+    "disease": "Osteoarthritis",
+    "symptoms": [
+      "joint stiffness",
+      "joint pain worse with use",
+      "reduced flexibility",
+      "grating sensation"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Osteoarthritis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "joint stiffness": [],
+      "joint pain worse with use": [],
+      "reduced flexibility": [],
+      "grating sensation": []
+    }
+  },
+  {
+    "disease": "Gout",
+    "symptoms": [
+      "sudden severe joint pain",
+      "redness",
+      "swelling",
+      "tenderness in joint"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Gout**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sudden severe joint pain": [],
+      "redness": [],
+      "swelling": [],
+      "tenderness in joint": []
+    }
+  },
+  {
+    "disease": "Obesity",
+    "symptoms": [
+      "excess body weight",
+      "fatigue",
+      "difficulty exercising",
+      "shortness of breath"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Obesity**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "excess body weight": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "difficulty exercising": [],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ]
+    }
+  },
+  {
+    "disease": "High Cholesterol",
+    "symptoms": [
+      "usually none",
+      "xanthelasma (rare)",
+      "coronary artery disease symptoms may appear later"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**High Cholesterol**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "usually none": [],
+      "xanthelasma (rare)": [],
+      "coronary artery disease symptoms may appear later": []
+    }
+  },
+  {
+    "disease": "Heart Failure",
+    "symptoms": [
+      "shortness of breath",
+      "fatigue",
+      "swelling in legs",
+      "rapid heartbeat",
+      "persistent cough"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Heart Failure**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "swelling in legs": [],
+      "rapid heartbeat": [],
+      "persistent cough": []
+    }
+  },
+  {
+    "disease": "Stroke",
+    "symptoms": [
+      "sudden numbness or weakness",
+      "confusion",
+      "trouble seeing",
+      "loss of balance",
+      "severe headache"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Stroke**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sudden numbness or weakness": [],
+      "confusion": [],
+      "trouble seeing": [],
+      "loss of balance": [],
+      "severe headache": []
+    }
+  },
+  {
+    "disease": "Heart Attack",
+    "symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "sweating",
+      "nausea",
+      "lightheadedness"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Heart Attack**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "chest pain": [
+        "tightness in chest",
+        "pressure on chest"
+      ],
+      "shortness of breath": [
+        "breathlessness",
+        "difficulty breathing"
+      ],
+      "sweating": [],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "lightheadedness": []
+    }
+  },
+  {
+    "disease": "Depression",
+    "symptoms": [
+      "persistent sadness",
+      "loss of interest",
+      "changes in appetite",
+      "sleep disturbances",
+      "fatigue"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Depression**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "persistent sadness": [],
+      "loss of interest": [],
+      "changes in appetite": [],
+      "sleep disturbances": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ]
+    }
+  },
+  {
+    "disease": "Anxiety Disorder",
+    "symptoms": [
+      "excessive worry",
+      "restlessness",
+      "muscle tension",
+      "sleep problems",
+      "rapid heartbeat"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Anxiety Disorder**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "excessive worry": [],
+      "restlessness": [],
+      "muscle tension": [],
+      "sleep problems": [],
+      "rapid heartbeat": []
+    }
+  },
+  {
+    "disease": "Insomnia",
+    "symptoms": [
+      "difficulty falling asleep",
+      "waking during night",
+      "early morning awakening",
+      "daytime fatigue"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Insomnia**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "difficulty falling asleep": [],
+      "waking during night": [],
+      "early morning awakening": [],
+      "daytime fatigue": []
+    }
+  },
+  {
+    "disease": "Stress",
+    "symptoms": [
+      "irritability",
+      "sleep problems",
+      "muscle tension",
+      "headache",
+      "difficulty concentrating"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Stress**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "irritability": [],
+      "sleep problems": [],
+      "muscle tension": [],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ],
+      "difficulty concentrating": []
+    }
+  },
+  {
+    "disease": "Vitamin D Deficiency",
+    "symptoms": [
+      "bone pain",
+      "muscle weakness",
+      "fatigue",
+      "depression",
+      "frequent infections"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Vitamin D Deficiency**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "bone pain": [],
+      "muscle weakness": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "depression": [],
+      "frequent infections": []
+    }
+  },
+  {
+    "disease": "Vitamin B12 Deficiency",
+    "symptoms": [
+      "fatigue",
+      "weakness",
+      "numbness or tingling",
+      "balance problems",
+      "memory issues"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Vitamin B12 Deficiency**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "weakness": [],
+      "numbness or tingling": [],
+      "balance problems": [],
+      "memory issues": []
+    }
+  },
+  {
+    "disease": "Polio",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "headache",
+      "stiffness in neck and back",
+      "muscle weakness"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Polio**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ],
+      "stiffness in neck and back": [],
+      "muscle weakness": []
+    }
+  },
+  {
+    "disease": "Tuberculosis",
+    "symptoms": [
+      "persistent cough",
+      "fever",
+      "night sweats",
+      "weight loss",
+      "fatigue"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Tuberculosis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "persistent cough": [],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "night sweats": [],
+      "weight loss": [],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ]
+    }
+  },
+  {
+    "disease": "Hepatitis A",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "nausea",
+      "abdominal pain",
+      "jaundice"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hepatitis A**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "abdominal pain": [
+        "stomach pain",
+        "belly pain"
+      ],
+      "jaundice": []
+    }
+  },
+  {
+    "disease": "Hepatitis B",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "loss of appetite",
+      "abdominal pain",
+      "jaundice"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hepatitis B**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "loss of appetite": [],
+      "abdominal pain": [
+        "stomach pain",
+        "belly pain"
+      ],
+      "jaundice": []
+    }
+  },
+  {
+    "disease": "Hepatitis C",
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "dark urine",
+      "jaundice (late)",
+      "abdominal pain"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hepatitis C**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "fatigue": [
+        "tiredness",
+        "exhaustion"
+      ],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "dark urine": [],
+      "jaundice (late)": [],
+      "abdominal pain": [
+        "stomach pain",
+        "belly pain"
+      ]
+    }
+  },
+  {
+    "disease": "Jaundice",
+    "symptoms": [
+      "yellowing of skin",
+      "yellowing of eyes",
+      "dark urine",
+      "light-colored stools",
+      "itching"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Jaundice**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "yellowing of skin": [],
+      "yellowing of eyes": [],
+      "dark urine": [],
+      "light-colored stools": [],
+      "itching": [
+        "pruritus",
+        "itchy skin"
+      ]
+    }
+  },
+  {
+    "disease": "Gallstones",
+    "symptoms": [
+      "sudden intense abdominal pain",
+      "back pain between shoulder blades",
+      "nausea",
+      "vomiting",
+      "fever if infected"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Gallstones**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sudden intense abdominal pain": [],
+      "back pain between shoulder blades": [],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "vomiting": [
+        "throwing up",
+        "emesis"
+      ],
+      "fever if infected": []
+    }
+  },
+  {
+    "disease": "Appendicitis",
+    "symptoms": [
+      "sudden abdominal pain starting near navel",
+      "nausea",
+      "loss of appetite",
+      "fever",
+      "pain on movement"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Appendicitis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "sudden abdominal pain starting near navel": [],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "loss of appetite": [],
+      "fever": [
+        "high temperature",
+        "raised body temperature",
+        "pyrexia"
+      ],
+      "pain on movement": []
+    }
+  },
+  {
+    "disease": "Hemorrhoids",
+    "symptoms": [
+      "pain during bowel movements",
+      "bright red blood on toilet paper",
+      "itching",
+      "swelling around anus"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hemorrhoids**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "pain during bowel movements": [],
+      "bright red blood on toilet paper": [],
+      "itching": [
+        "pruritus",
+        "itchy skin"
+      ],
+      "swelling around anus": []
+    }
+  },
+  {
+    "disease": "Acne",
+    "symptoms": [
+      "whiteheads",
+      "blackheads",
+      "pimples",
+      "redness",
+      "oily skin"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Acne**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "whiteheads": [],
+      "blackheads": [],
+      "pimples": [],
+      "redness": [],
+      "oily skin": []
+    }
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": [
+      "dry itchy skin",
+      "red patches",
+      "blisters",
+      "thickened skin",
+      "scaly patches"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Eczema**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "dry itchy skin": [],
+      "red patches": [],
+      "blisters": [],
+      "thickened skin": [],
+      "scaly patches": []
+    }
+  },
+  {
+    "disease": "Psoriasis",
+    "symptoms": [
+      "red scaly patches",
+      "itching",
+      "joint pain (psoriatic arthritis)",
+      "nail changes"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Psoriasis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "red scaly patches": [],
+      "itching": [
+        "pruritus",
+        "itchy skin"
+      ],
+      "joint pain (psoriatic arthritis)": [],
+      "nail changes": []
+    }
+  },
+  {
+    "disease": "Dandruff",
+    "symptoms": [
+      "flaky scalp",
+      "itchy scalp",
+      "white flakes on hair and shoulders"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Dandruff**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "flaky scalp": [],
+      "itchy scalp": [],
+      "white flakes on hair and shoulders": []
+    }
+  },
+  {
+    "disease": "Hair Loss",
+    "symptoms": [
+      "gradual thinning of hair",
+      "bald patches",
+      "receding hairline",
+      "excessive hair shedding"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hair Loss**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "gradual thinning of hair": [],
+      "bald patches": [],
+      "receding hairline": [],
+      "excessive hair shedding": []
+    }
+  },
+  {
+    "disease": "Eye Strain",
+    "symptoms": [
+      "dry eyes",
+      "headache",
+      "blurred vision",
+      "sore eyes",
+      "difficulty focusing"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Eye Strain**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "dry eyes": [],
+      "headache": [
+        "head pain",
+        "pressure in head"
+      ],
+      "blurred vision": [],
+      "sore eyes": [],
+      "difficulty focusing": []
+    }
+  },
+  {
+    "disease": "Cataract",
+    "symptoms": [
+      "blurry vision",
+      "glare from lights",
+      "faded colors",
+      "poor night vision"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Cataract**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "blurry vision": [],
+      "glare from lights": [],
+      "faded colors": [],
+      "poor night vision": []
+    }
+  },
+  {
+    "disease": "Glaucoma",
+    "symptoms": [
+      "patchy blind spots",
+      "severe eye pain",
+      "nausea",
+      "blurred vision",
+      "halos around lights"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Glaucoma**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "patchy blind spots": [],
+      "severe eye pain": [],
+      "nausea": [
+        "queasiness",
+        "feeling sick"
+      ],
+      "blurred vision": [],
+      "halos around lights": []
+    }
+  },
+  {
+    "disease": "Otitis Externa",
+    "symptoms": [
+      "ear pain",
+      "itchy ear canal",
+      "discharge from ear",
+      "feeling of fullness in ear"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Otitis Externa**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "ear pain": [],
+      "itchy ear canal": [],
+      "discharge from ear": [],
+      "feeling of fullness in ear": []
+    }
+  },
+  {
+    "disease": "Ear Wax",
+    "symptoms": [
+      "hearing difficulty",
+      "fullness in ear",
+      "ear discomfort",
+      "tinnitus"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Ear Wax**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "hearing difficulty": [],
+      "fullness in ear": [],
+      "ear discomfort": [],
+      "tinnitus": []
+    }
+  },
+  {
+    "disease": "Toothache",
+    "symptoms": [
+      "localized severe tooth pain",
+      "sensitivity to hot/cold",
+      "swelling",
+      "difficulty chewing"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Toothache**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "localized severe tooth pain": [],
+      "sensitivity to hot/cold": [],
+      "swelling": [],
+      "difficulty chewing": []
+    }
+  },
+  {
+    "disease": "Gum Disease",
+    "symptoms": [
+      "bleeding gums",
+      "red swollen gums",
+      "bad breath",
+      "receding gums"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Gum Disease**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "bleeding gums": [],
+      "red swollen gums": [],
+      "bad breath": [],
+      "receding gums": []
+    }
+  },
+  {
+    "disease": "Cavity",
+    "symptoms": [
+      "tooth pain",
+      "sensitivity to hot/cold",
+      "visible hole in tooth",
+      "discoloration"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Cavity**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "tooth pain": [],
+      "sensitivity to hot/cold": [],
+      "visible hole in tooth": [],
+      "discoloration": []
+    }
+  },
+  {
+    "disease": "Bad Breath",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Bad Breath**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Pregnancy Morning Sickness",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Pregnancy Morning Sickness**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Menstrual Cramps",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Menstrual Cramps**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "PCOS",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**PCOS**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Endometriosis",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Endometriosis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Pelvic Inflammatory Disease",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Pelvic Inflammatory Disease**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Urinary Tract Infection (UTI)(Women)",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**UTI (Women)**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Urinary Tract Infection (UTI)(Men)",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**UTI (Men)**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Low Blood Pressure",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Low Blood Pressure**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Heat Rash",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Heat Rash**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Viral Fever",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Viral Fever**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Seasonal Allergies",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Seasonal Allergies**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Dust Allergy",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Dust Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Cold Allergy",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Cold Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Motion Sickness",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Motion Sickness**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Travel Diarrhea",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Travel Diarrhea**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Dog Bite(Rabies risk)",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Dog Bite (Rabies risk)**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Snake Bite",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Snake Bite**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Insect Bite Allergy",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Insect Bite Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Food Allergy",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Food Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Peanut Allergy",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Peanut Allergy**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Lactose Intolerance",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Lactose Intolerance**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Gluten Sensitivity",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Gluten Sensitivity**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Astigmatism",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Astigmatism**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Myopia",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Myopia**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Hypermetropia",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Hypermetropia**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Dry Eyes",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Dry Eyes**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Concussion",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Concussion**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Minor Head Injury",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Minor Head Injury**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Fracture",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Fracture**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Sprain",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Sprain**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Strain",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Strain**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Muscle Cramp",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Muscle Cramp**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Overuse Injury",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Overuse Injury**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Sports Injury",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Sports Injury**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Carpal Tunnel Syndrome",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Carpal Tunnel Syndrome**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Computer Vision Syndrome",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Computer Vision Syndrome**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Work Stress",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Work Stress**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Burnout",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Burnout**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Obstructive Sleep Apnea",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Obstructive Sleep Apnea**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Snoring",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Snoring**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "GERD",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**GERD**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "IBS",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**IBS**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Crohn’s Disease",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Crohn’s Disease**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  },
+  {
+    "disease": "Ulcerative Colitis",
+    "symptoms": [
+      "symptom details not available",
+      "please consult a healthcare professional"
+    ],
+    "remedies": "General lifestyle changes, hydration, rest, or medical treatment as per doctor.",
+    "when_to_escalate": "If symptoms persist, worsen, or cause severe distress, seek medical care.",
+    "source": "WHO / CDC / NHS Health Guidance",
+    "formatted_reply": "**Ulcerative Colitis**\n\n🔹 **Symptoms:** varies by individual\n💊 **Remedies:** General lifestyle changes, hydration, rest, or medical treatment as per doctor.\n⚠️ **When to see a doctor:** If symptoms persist, worsen, or cause severe distress, seek medical care.\n📖 **Source:** WHO / CDC / NHS Health Guidance\n\n⚠️ This is general health info, not a substitute for professional medical advice.",
+    "symptom_synonyms": {
+      "symptom details not available": [],
+      "please consult a healthcare professional": []
+    }
+  }
+]
